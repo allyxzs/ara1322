@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "id": "NEG-01",
+      "title": "Harbour at dawn",
+      "year": 1897,
+      "process": "gelatin silver",
+      "creator": "M. Alves",
+      "location": "Box A1",
+      "condition": "good",
+      "storageTempC": 18,
+      "storageRhPct": 38
+    },
+    {
+      "id": "NEG-02",
+      "title": "Market square",
+      "year": 1904,
+      "process": "albumen",
+      "creator": "",
+      "location": "Box A1",
+      "condition": "fragile",
+      "storageTempC": 23,
+      "storageRhPct": 58
+    },
+    {
+      "id": "NEG-03",
+      "title": "Studio portrait",
+      "year": 1912,
+      "process": "gelatin silver",
+      "creator": "R. Prado",
+      "location": "Box B2",
+      "condition": "poor",
+      "storageTempC": 26,
+      "storageRhPct": 66
+    },
+    {
+      "id": "NEG-04",
+      "title": "Railway station",
+      "year": 1926,
+      "process": "nitrate film",
+      "creator": "L. Costa",
+      "location": "Vault C",
+      "condition": "good",
+      "storageTempC": 12,
+      "storageRhPct": 35
+    }
+  ]
+}
