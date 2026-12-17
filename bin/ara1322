@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""ARA 1322 Old Photography Archive — launcher (stdlib only)."""
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
+from arquivo_foto.cli import main
+raise SystemExit(main())
