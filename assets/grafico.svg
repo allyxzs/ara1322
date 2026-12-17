@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 256" width="760" height="256">
+<rect width="760" height="256" fill="#04121f"/><text x="16" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#eaf7ff">ARA 1322 · preservation scores</text>
+<text x="16" y="74" font-family="sans-serif" font-size="14" fill="#eaf7ff">NEG-01 1897</text><rect x="240" y="56" width="418" height="24" rx="6" fill="#7dd3fc"/><text x="670" y="74" font-family="sans-serif" font-size="14" fill="#7dd3fc">95</text>
+<text x="16" y="118" font-family="sans-serif" font-size="14" fill="#eaf7ff">NEG-02 1904</text><rect x="240" y="100" width="198" height="24" rx="6" fill="#7dd3fc"/><text x="450" y="118" font-family="sans-serif" font-size="14" fill="#7dd3fc">45</text>
+<text x="16" y="162" font-family="sans-serif" font-size="14" fill="#eaf7ff">NEG-03 1912</text><rect x="240" y="144" width="35" height="24" rx="6" fill="#7dd3fc"/><text x="287" y="162" font-family="sans-serif" font-size="14" fill="#7dd3fc">8</text>
+<text x="16" y="206" font-family="sans-serif" font-size="14" fill="#eaf7ff">NEG-04 1926</text><rect x="240" y="188" width="418" height="24" rx="6" fill="#7dd3fc"/><text x="670" y="206" font-family="sans-serif" font-size="14" fill="#7dd3fc">95</text>
+</svg>
